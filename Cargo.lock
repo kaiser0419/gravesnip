@@ -86,7 +86,7 @@ checksum = "312d2295c7302019c395cfb90dacd00a82a2eabd700429bba9c7a3f38dbbe11b"
 
 [[package]]
 name = "gravesnip"
-version = "1.0.0"
+version = "1.0.1-fix.1"
 dependencies = [
  "embed-resource",
  "gravesnip-core",
@@ -102,7 +102,7 @@ dependencies = [
 
 [[package]]
 name = "gravesnip-core"
-version = "1.0.0"
+version = "1.0.1-fix.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -110,7 +110,7 @@ dependencies = [
 
 [[package]]
 name = "gravesnip-xaml"
-version = "1.0.0"
+version = "1.0.1-fix.1"
 dependencies = [
  "windows-bindgen",
  "windows-collections",
